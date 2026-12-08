@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Outcast Baseball</title>
+  <meta name="description" content="Contact Outcast Baseball in Kettering, Ohio for registration, sponsorship, or website help.">
+  <link rel="icon" href="images/logo-small.jpg">
+  <link rel="apple-touch-icon" href="images/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="images/logo.jpg" alt="Outcast Baseball logo">
+        <span>
+          <span class="brand-name">Outcast</span>
+          <span class="brand-sub">Baseball · Kettering, Ohio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="photos.html">Photos</a>
+      <a href="registration.html">Register</a>
+      <a href="links.html">Links</a>
+      <a href="donate.html">Donate</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Get in touch</p>
+        <h1>Contact</h1>
+        <p class="lede">Baseball questions go to the team. Website problems go to webadmin@outcastbaseball.com.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="stack">
+          <article class="info-card">
+            <h3>Website</h3>
+            <p><a class="js-email" href="mailto:webadmin@outcastbaseball.com">webadmin@outcastbaseball.com</a></p>
+            <p>Broken links, photo take-down requests, and anything about this site.</p>
+          </article>
+          <article class="info-card">
+            <h3>Team</h3>
+            <p><a class="js-team-email" href="mailto:outcastbaseball@gmail.com">outcastbaseball@gmail.com</a></p>
+            <p class="js-phone-row" hidden>Phone: <a class="js-phone" href="#"></a></p>
+            <p class="js-address" hidden></p>
+            <p class="js-field" hidden></p>
+          </article>
+          <article class="info-card">
+            <h3>Social</h3>
+            <p><a class="js-facebook" href="https://www.facebook.com/p/Outcast-Baseball-Organization-61592996127114/" target="_blank" rel="noopener noreferrer">Facebook</a></p>
+            <p><a class="js-instagram" href="https://www.instagram.com/outcast.baseball/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+          </article>
+        </div>
+        <form class="info-card js-mail-form" method="post" action="mailto:webadmin@outcastbaseball.com" data-topic="Website message">
+          <h3>Send a message</h3>
+          <p class="form-note">This opens your email app with the message ready to send, unless a form service is connected in config.js.</p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone <span class="fine-print">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option>Registration</option>
+              <option>Schedule</option>
+              <option>Sponsorship</option>
+              <option>Website</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required maxlength="2000"></textarea>
+          </div>
+          <div class="hp-field">
+            <label for="company">Company</label>
+            <input id="company" name="company" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="button" type="submit">Send</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-label">Outcast Baseball</p>
+        <p>Select baseball in Kettering, Ohio. Different by choice. United by the game.</p>
+        <p class="js-address" hidden></p>
+        <p class="js-field" hidden></p>
+      </div>
+      <div>
+        <p class="footer-label">Visit</p>
+        <ul class="footer-links">
+          <li><a href="team.html">Team</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="registration.html">Register</a></li>
+          <li><a href="donate.html">Donate &amp; sponsor</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-label">Contact</p>
+        <ul class="footer-links">
+          <li><a class="js-email" href="mailto:webadmin@outcastbaseball.com">webadmin@outcastbaseball.com</a></li>
+          <li class="js-phone-row" hidden>Phone: <a class="js-phone" href="#"></a></li>
+          <li><a class="js-facebook" href="https://www.facebook.com/p/Outcast-Baseball-Organization-61592996127114/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a class="js-instagram" href="https://www.instagram.com/outcast.baseball/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span class="js-year">2026</span> Outcast Baseball Organization. Kettering, Ohio. Website questions: <a class="js-email" href="mailto:webadmin@outcastbaseball.com">webadmin@outcastbaseball.com</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
