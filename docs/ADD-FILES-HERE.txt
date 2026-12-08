@@ -1,0 +1,7 @@
+Put registration PDFs and other documents in this folder.
+
+Then list each file in js/documents.js.
+The file name in that list must match the uploaded file exactly.
+
+Step-by-step instructions are in README.md at the top of this project.
+Use simple file names such as 2026-spring-registration.pdf.

@@ -1,0 +1,7 @@
+Put team photos in this folder.
+
+Then list each photo in js/photos.js.
+Use .jpg, .jpeg, .png, or .webp files. iPhone .HEIC photos will not display.
+
+Get a parent's OK before posting a picture of a player.
+Step-by-step instructions are in README.md.
