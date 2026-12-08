@@ -1,4 +1,41 @@
+# Outcast Baseball — files that should not go on the public GitHub repo.
+# Registration PDFs belong in docs/ and should be committed. Do not ignore those.
+
+# macOS / Windows junk
 .DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editors and local tools
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+.cursor/
+
+# Local Python / virtual environments
 .venv/
-outcast-baseball.code-workspace
+venv/
+__pycache__/
+*.py[cod]
+.Python
+
+# Secrets and local env files
+.env
+.env.*
+!.env.example
+
+# Logs and temp files
+*.log
+tmp/
+temp/
+.cache/
+
+# Large Facebook page dump used while building the site.
+# Keep this off GitHub. It is not needed to run the website.
 Outcast Baseball Organization _ Kettering OH _ Facebook.pdf
